@@ -156,12 +156,21 @@ h2{
 .container4 {
     max-width: 90vw;
     box-sizing: border-box;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    margin: 0;
 }
 
 
-/* Mobile Responsive Design */
+
+/* Mobile Responsive Design
 
 /* Tablets and smaller laptops */
+/*
 @media screen and (max-width: 768px) {
 
     body {
@@ -207,10 +216,10 @@ h2{
         font-size: 16px;
     }
 }
+ */
 
 
-/* Small mobile screens */
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 600px) {
 
     body {
         padding: 25px 10px;
@@ -220,11 +229,18 @@ h2{
     .container2,
     .container3,
     .container4 {
-        width: 95%;
-        min-height: 280px;
-        padding: 18px;
+        width: 350px;
+        min-height: 380px;
+        padding: 15px;
         margin: 15px auto;
         border-radius: 15px;
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+    margin: 0;
     }
 
     h1 {
@@ -236,13 +252,16 @@ h2{
     }
 
     p {
-        font-size: 14px;
+        font-size: 12px;
         line-height: 1.5;
     }
 
     input {
         width: 100%;
         font-size: 15px;
+    }
+    input::placeholder{
+        font-size:15px;
     }
 
     button {
